@@ -6160,6 +6160,21 @@
         "note": []
     },
     {
+        "term": "~ザウルス",
+        "readings": "",
+        "link": "https://wesleycrobertson.wordpress.com/?p=26724#Zaurus",
+        "type": [
+            "Ending"
+        ],
+        "meaning": [
+            "A sentence-final ending which can function as any form of ~ます or ~です that adds a light, silly feeling"
+        ],
+        "example": [
+            "「残業ザウルス？」「そうだよ。悲しザウルス。」(“Are you working late-a-saurus?” “Yeah… I’m sad-a-saurus.”)"
+        ],
+        "note": []
+    },
+    {
         "term": "座席ガチャ",
         "readings": [
             "ざせきがちゃ"
@@ -8698,6 +8713,23 @@
         "note": []
     },
     {
+        "term": "ちょー盛れてる",
+        "readings": [
+            "ちょーもれてる"
+        ],
+        "link": "https://wesleycrobertson.wordpress.com/?p=26724#More",
+        "type": [
+            "Phrase"
+        ],
+        "meaning": [
+            "Looks very good, attractive, and/or sexy."
+        ],
+        "example": [
+            "ねぇ、ちょー盛れてない？ (Don’t they look great?)"
+        ],
+        "note": []
+    },
+    {
         "term": "ちょえ",
         "readings": "",
         "link": "https://wesleycrobertson.wordpress.com/2023/01/31/japanese-slang-review-january-2023/#Choe",
@@ -9908,6 +9940,23 @@
         "note": []
     },
     {
+        "term": "泣けなくて死ぬ",
+        "readings": [
+            "なけなくてしぬ"
+        ],
+        "link": "https://wesleycrobertson.wordpress.com/?p=26724#Nocry",
+        "type": [
+            "Phrase"
+        ],
+        "meaning": [
+            "While literally meaning “I can’t cry and so I’m dead”, this is used to blow off sadness by expressing how funny it is that you can’t even be sad about something which is supposed to make you sad"
+        ],
+        "example": [
+            "彼氏と別れたけど、泣けなくて死ぬ (I broke up with my boyfriend lmao can’t even feel sad about it)"
+        ],
+        "note": []
+    },
+    {
         "term": "生主",
         "readings": [
             "なまぬし"
@@ -9921,23 +9970,6 @@
         ],
         "example": [
             "好きな生主がやめた (The livestreamer I like quit)"
-        ],
-        "note": []
-    },
-    {
-        "term": "猫耳ピース",
-        "readings": [
-            "ねこみみぴーす"
-        ],
-        "link": "https://wesleycrobertson.wordpress.com/?p=11943#Neko",
-        "type": [
-            "Noun"
-        ],
-        "meaning": [
-            "To turn your fingers into peace signs and put them on your head to create cat ears"
-        ],
-        "example": [
-            "はい、猫耳ピースで写真撮ろう！ (Let’s do a cat-ear-peace picture)"
         ],
         "note": []
     },
@@ -10274,6 +10306,22 @@
         "note": []
     },
     {
+        "term": "にゃす",
+        "readings": "",
+        "link": "https://wesleycrobertson.wordpress.com/?p=26724#Nya",
+        "type": [
+            "Sentence ending, utterance"
+        ],
+        "meaning": [
+            "A meaningless ending attached to sentences to make them cuter or lighter sounding (see also にょ)",
+            "An utterance expressing understanding or confirmation"
+        ],
+        "example": [
+            "「ありがとにゃーす！」「にゃーす！」(“Thanks!” “Yup!”)"
+        ],
+        "note": []
+    },
+    {
         "term": "にゃんにゃん",
         "readings": "",
         "link": "https://wesleycrobertson.wordpress.com/2024/05/29/in-this-blog-post-i-try-to-convince-you-to-watch-futekisetu-nimo-hodo-ga-aru/",
@@ -10307,6 +10355,22 @@
         "note": [
             "Similar specialist verbs exist for other films, click the link to see"
         ]
+    },
+    {
+        "term": "にょ",
+        "readings": "",
+        "link": "https://wesleycrobertson.wordpress.com/?p=26724#Nya",
+        "type": [
+            "Sentence ending, utterance"
+        ],
+        "meaning": [
+            "A meaningless ending attached to sentences to make them cuter or lighter sounding (see also にゃす)",
+            "An utterance expressing understanding or confirmation"
+        ],
+        "example": [
+            "「おはにょ! 今日は駅でいい？」「にょ」(“Good morning! Is the station okay for today?” “Yup”)"
+        ],
+        "note": []
     },
     {
         "term": "ぬい",
@@ -10532,6 +10596,23 @@
         ],
         "example": [
             "いつも家帰ってからすぐ猫吸う (The first thing I do after getting home is always sniffing my cat)"
+        ],
+        "note": []
+    },
+    {
+        "term": "猫耳ピース",
+        "readings": [
+            "ねこみみぴーす"
+        ],
+        "link": "https://wesleycrobertson.wordpress.com/?p=11943#Neko",
+        "type": [
+            "Noun"
+        ],
+        "meaning": [
+            "To turn your fingers into peace signs and put them on your head to create cat ears"
+        ],
+        "example": [
+            "はい、猫耳ピースで写真撮ろう！ (Let’s do a cat-ear-peace picture)"
         ],
         "note": []
     },
@@ -13837,6 +13918,21 @@
             "横攻めはBLの横恋慕ってことだ (Yoko-zeme are the homewreckers of BL stories)",
             "アイスの話になると、僕は横攻め派だ (When it comes to ice-cream, I eat it from the side)"
         ],
+        "note": []
+    },
+    {
+        "term": "横バウンス",
+        "readings": [
+            "よこばうんす"
+        ],
+        "link": "https://wesleycrobertson.wordpress.com/?p=26724#Yoko",
+        "type": [
+            "Noun, Verb via +する"
+        ],
+        "meaning": [
+            "A dance made by jumping with feet stretched out from left to right in rhythm to music, often while making and un-making an X with your hands"
+        ],
+        "example": [],
         "note": []
     },
     {
