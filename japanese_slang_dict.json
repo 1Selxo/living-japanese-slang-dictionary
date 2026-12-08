@@ -6895,6 +6895,23 @@
         "note": []
     },
     {
+        "term": "情緒ジェットコースター",
+        "readings": [
+            "じょうちょじぇっとこーすたー"
+        ],
+        "link": "https://wesleycrobertson.wordpress.com/?p=23470&preview=true#Coaster",
+        "type": [
+            "Noun"
+        ],
+        "meaning": [
+            "Emotional rollercoaster"
+        ],
+        "example": [
+            "テスト前の情緒ジェットコースターが一番大変 (The emotional rollercoaster before a test is the worst)"
+        ],
+        "note": []
+    },
+    {
         "term": "情弱",
         "readings": [
             "じょうじゃく"
@@ -6929,19 +6946,19 @@
         "note": []
     },
     {
-        "term": "情緒ジェットコースター",
+        "term": "上等界隈",
         "readings": [
-            "じょうちょじぇっとこーすたー"
+            "じょうとうかいわい"
         ],
-        "link": "https://wesleycrobertson.wordpress.com/?p=23470&preview=true#Coaster",
+        "link": "https://wesleycrobertson.wordpress.com/?p=26724#Joto",
         "type": [
             "Noun"
         ],
         "meaning": [
-            "Emotional rollercoaster"
+            "People who are aggressive and confrontational, bad boys and bad girls, ruffians and people with a minor criminal past"
         ],
         "example": [
-            "テスト前の情緒ジェットコースターが一番大変 (The emotional rollercoaster before a test is the worst)"
+            "上等界隈と付き合いたい？ (Do you want to date a baddie?)"
         ],
         "note": []
     },
@@ -11091,6 +11108,24 @@
         ]
     },
     {
+        "term": "バ嫌",
+        "readings": [
+            "ばいや",
+            "ばけん"
+        ],
+        "link": "https://wesleycrobertson.wordpress.com/?p=23768&preview=true#Notbasashi",
+        "type": [
+            "Phrase"
+        ],
+        "meaning": [
+            "Disliking your part time job"
+        ],
+        "example": [
+            "まだバ嫌じゃないけど最近あまり楽しくない (I don’t hate my part-time gig yet but it’s not fun lately)"
+        ],
+        "note": []
+    },
+    {
         "term": "バウムクーヘンエンド",
         "readings": "",
         "link": "https://wesleycrobertson.wordpress.com/2022/06/30/japanese-slang-review-june-2022/#Baumkuchen",
@@ -11102,6 +11137,23 @@
         ],
         "example": [
             "絶対その二人が結婚してハッピーエンドになると思ったがまさかのバウムクーヘンエンド！！ (I was sure these two would get married and live happily ever after but it’s not to be!??!)"
+        ],
+        "note": []
+    },
+    {
+        "term": "バおわ",
+        "readings": [
+            "ばおわ"
+        ],
+        "link": "https://wesleycrobertson.wordpress.com/?p=23768&preview=true#Notbasashi",
+        "type": [
+            "Phrase"
+        ],
+        "meaning": [
+            "Part time job is done"
+        ],
+        "example": [
+            "バおわだからすぐ行くよ (Just got of my part-time job, heading over now)"
         ],
         "note": []
     },
@@ -11187,41 +11239,6 @@
             "推しが爆誕した！ (My bias got older!)",
             "新しい化粧品を使ってみて急に美人が爆誕した (I tried out some new make up and all of a sudden a beauty appeared!)",
             "爆誕つけるのを忘れてごめん！ (Sorry for forgetting to tag you in a happy birthday post!)"
-        ],
-        "note": []
-    },
-    {
-        "term": "バ嫌",
-        "readings": [
-            "ばいや",
-            "ばけん"
-        ],
-        "link": "https://wesleycrobertson.wordpress.com/?p=23768&preview=true#Notbasashi",
-        "type": [
-            "Phrase"
-        ],
-        "meaning": [
-            "Disliking your part time job"
-        ],
-        "example": [
-            "まだバ嫌じゃないけど最近あまり楽しくない (I don’t hate my part-time gig yet but it’s not fun lately)"
-        ],
-        "note": []
-    },
-    {
-        "term": "バおわ",
-        "readings": [
-            "ばおわ"
-        ],
-        "link": "https://wesleycrobertson.wordpress.com/?p=23768&preview=true#Notbasashi",
-        "type": [
-            "Phrase"
-        ],
-        "meaning": [
-            "Part time job is done"
-        ],
-        "example": [
-            "バおわだからすぐ行くよ (Just got of my part-time job, heading over now)"
         ],
         "note": []
     },
@@ -11320,6 +11337,23 @@
         ],
         "example": [
             "私はメイクが濃すぎるとちょっとバブる (When I put on too much makeup I look a bit childish)"
+        ],
+        "note": []
+    },
+    {
+        "term": "ばり気まずい",
+        "readings": [
+            "ばりきまずい"
+        ],
+        "link": "https://wesleycrobertson.wordpress.com/?p=26724#Bariki",
+        "type": [
+            "い Adjective"
+        ],
+        "meaning": [
+            "Extremely uncomfortable, awkward, or cringe"
+        ],
+        "example": [
+            "デートで元カノとばったり会って、ばり気まずかった (I ran into my ex girlfriend on a date, totally awks)"
         ],
         "note": []
     },
