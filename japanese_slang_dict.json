@@ -751,6 +751,21 @@
         "note": []
     },
     {
+        "term": "憧れるのをやめちまえ谷",
+        "readings": [
+            "あこがれるのをやめちまえたに"
+        ],
+        "link": "https://wesleycrobertson.wordpress.com/?p=26530&preview=true&_thumbnail_id=26912#Tani",
+        "type": [
+            "Phrase"
+        ],
+        "meaning": [
+            "A meme image of Shohei Otani looking odd, treated as a kind of devil version of the player"
+        ],
+        "example": [],
+        "note": []
+    },
+    {
         "term": "アクキー",
         "readings": "",
         "link": "https://wesleycrobertson.wordpress.com/2021/04/30/japanese-slang-review-april-2021/#Aku",
@@ -3616,6 +3631,25 @@
         "note": []
     },
     {
+        "term": "ネ申",
+        "readings": [
+            "かみ",
+            "ねしん",
+            "or ねもうす"
+        ],
+        "link": "https://wesleycrobertson.wordpress.com/?p=26530&preview=true&_thumbnail_id=26912#God",
+        "type": [
+            "Noun"
+        ],
+        "meaning": [
+            "The best, same as 神"
+        ],
+        "example": [
+            "私の推しはネ申過ぎ (My bias is too goated)"
+        ],
+        "note": []
+    },
+    {
         "term": "神回",
         "readings": [
             "かみかい"
@@ -5854,6 +5888,23 @@
         "note": []
     },
     {
+        "term": "最後の餃子か",
+        "readings": [
+            "さいごのぎょうざか"
+        ],
+        "link": "https://wesleycrobertson.wordpress.com/?p=26530&preview=true&_thumbnail_id=26912#Gyoza",
+        "type": [
+            "Phrase"
+        ],
+        "meaning": [
+            "A phrase used to refer to a situation where people can’t decide on who will take the next action, or as a replacement for 遠慮の塊, wherein there’s one piece of food left no one is taking"
+        ],
+        "example": [
+            "「晩ご飯どうする？」「分からない。あなたの好みは？」「最後の餃子か」 (“What should we do for dinner?” “I dunno, what’s your preference?” “This is like the final gyoza…”)"
+        ],
+        "note": []
+    },
+    {
         "term": "桜に攫われそう",
         "readings": [
             "さくらにさらわれそう"
@@ -7420,6 +7471,21 @@
         ]
     },
     {
+        "term": "スラガガー",
+        "readings": "",
+        "link": "https://wesleycrobertson.wordpress.com/?p=26530&preview=true&_thumbnail_id=26912#Suragaga",
+        "type": [
+            "Noun"
+        ],
+        "meaning": [
+            "A baseball player who can hit the ball far but is known for a rather pathetic batting average"
+        ],
+        "example": [
+            "スラガガーにお金をかけるのはバカだよ (Betting on an inconsistent batter is stupid)"
+        ],
+        "note": []
+    },
+    {
         "term": "スルメ曲",
         "readings": [
             "するめきょく"
@@ -8079,6 +8145,22 @@
         ]
     },
     {
+        "term": "たのピク",
+        "readings": "",
+        "link": "https://wesleycrobertson.wordpress.com/?p=26530&preview=true&_thumbnail_id=26912#Tanopiku",
+        "type": [
+            "Noun"
+        ],
+        "meaning": [
+            "An enjoyable picnic",
+            "An image of a girl which became a source of gender-related debates online, see description for more detail"
+        ],
+        "example": [
+            "今日のたのピクはよかったね (Today’s fun picnic was nice!)"
+        ],
+        "note": []
+    },
+    {
         "term": "魂募集",
         "readings": [
             "たましいぼしゅう"
@@ -8162,6 +8244,23 @@
         "note": [
             "The ～してる spelling is more “official” than the “correct” ~している version, but both exist"
         ]
+    },
+    {
+        "term": "大丈V",
+        "readings": [
+            "だいじょうぶい"
+        ],
+        "link": "https://wesleycrobertson.wordpress.com/?p=26530&preview=true&_thumbnail_id=26912#DJV",
+        "type": [
+            "Noun"
+        ],
+        "meaning": [
+            "All good"
+        ],
+        "example": [
+            "私は大丈Vだよ！ (I’m great!)"
+        ],
+        "note": []
     },
     {
         "term": "大団円",
@@ -10715,6 +10814,23 @@
         "note": []
     },
     {
+        "term": "年末調整",
+        "readings": [
+            "ねんまつちょうせい"
+        ],
+        "link": "https://wesleycrobertson.wordpress.com/?p=26530&preview=true&_thumbnail_id=26912#Nenmatsu",
+        "type": [
+            "Noun/Phrase"
+        ],
+        "meaning": [
+            "Getting a boyfriend or girlfriend in time for Christmas"
+        ],
+        "example": [
+            "十二月五日に降られたので早く年末調整しないと (I got dumped on December 5th so I’ve only got a few days to find a partner)"
+        ],
+        "note": []
+    },
+    {
         "term": "年齢操作",
         "readings": [
             "ねんれいそうさ"
@@ -10906,6 +11022,23 @@
         ],
         "example": [
             "このはかコスのおがけでニキビが全部消えた (Because of this miracle cosmetic all my acne went away)"
+        ],
+        "note": []
+    },
+    {
+        "term": "儚い女",
+        "readings": [
+            "はかないおんな"
+        ],
+        "link": "https://wesleycrobertson.wordpress.com/?p=26530&preview=true&_thumbnail_id=26912#Hakanai",
+        "type": [
+            "Phrase, Adjective as 儚い"
+        ],
+        "meaning": [
+            "A woman who behaves in a way that is not hakanai, as in not-quiet, not-shy, not-ignorable, etc."
+        ],
+        "example": [
+            "私は儚い女だから一人でビールを六杯飲んだ (Because I’m demure I drank 6 beers)"
         ],
         "note": []
     },
@@ -11859,6 +11992,36 @@
         ]
     },
     {
+        "term": "フェムケア",
+        "readings": "",
+        "link": "https://wesleycrobertson.wordpress.com/?p=26530&preview=true&_thumbnail_id=26912#Fem",
+        "type": [
+            "Noun"
+        ],
+        "meaning": [
+            "Personal care for women, or in some cases just cosmetic procedures"
+        ],
+        "example": [
+            "デリケートゾーンの脱毛がCMでフェムケアを呼ばれているけど、どう思う？(Waxing has been called “women’s care” in advertising, but how do you feel about that?)"
+        ],
+        "note": []
+    },
+    {
+        "term": "フェムテック",
+        "readings": "",
+        "link": "https://wesleycrobertson.wordpress.com/?p=26530&preview=true&_thumbnail_id=26912#Fem",
+        "type": [
+            "Noun"
+        ],
+        "meaning": [
+            "Technology designed to assist women with their health/life, such as apps that track periods, etc."
+        ],
+        "example": [
+            "最近のフェムテックはすごいけど、個人データをこんなに入れるのが怖い (Recent femtech is amazing, but entering this much personal data is scary)"
+        ],
+        "note": []
+    },
+    {
         "term": "フードファイト",
         "readings": "",
         "link": "https://wesleycrobertson.wordpress.com/?p=10994#Food",
@@ -12571,6 +12734,51 @@
         "note": []
     },
     {
+        "term": "ホバッチ、グー",
+        "readings": "",
+        "link": "https://wesleycrobertson.wordpress.com/?p=26530&preview=true&_thumbnail_id=26912#Hobachi",
+        "type": [
+            "Phrase"
+        ],
+        "meaning": [
+            "Something is good"
+        ],
+        "example": [
+            "このかぼちゃはホバッチ、グーだね！ (This pumpkin is awesome)"
+        ],
+        "note": []
+    },
+    {
+        "term": "ホバホバしい",
+        "readings": "",
+        "link": "https://wesleycrobertson.wordpress.com/?p=26530&preview=true&_thumbnail_id=26912#Hobachi",
+        "type": [
+            "い Adjective"
+        ],
+        "meaning": [
+            "Vexing, annoying, stupid, and/or cringe"
+        ],
+        "example": [
+            "かぼちゃがなくてホバホバしい (I don’t have any pumpkins, how frustrating)"
+        ],
+        "note": []
+    },
+    {
+        "term": "ホワイトキック",
+        "readings": "",
+        "link": "https://wesleycrobertson.wordpress.com/?p=25480&preview=true#Whitekick",
+        "type": [
+            "Noun"
+        ],
+        "meaning": [
+            "Feeling as though your mood or the atmosphere/vibes have been ruined"
+        ],
+        "example": [
+            "元彼とばったり遇ってホワイトキックだった。(I ran into my ex boyfriend and it ruined my day)"
+        ],
+        "note": []
+    },
+    {
         "term": "本人不在誕生日会",
         "readings": [
             "ほんにんふざいだんじょうびかい"
@@ -12767,21 +12975,6 @@
         "note": [
             "Almost always appears in the ~ている or ~った form"
         ]
-    },
-    {
-        "term": "ホワイトキック",
-        "readings": "",
-        "link": "https://wesleycrobertson.wordpress.com/?p=25480&preview=true#Whitekick",
-        "type": [
-            "Noun"
-        ],
-        "meaning": [
-            "Feeling as though your mood or the atmosphere/vibes have been ruined"
-        ],
-        "example": [
-            "元彼とばったり遇ってホワイトキックだった。(I ran into my ex boyfriend and it ruined my day)"
-        ],
-        "note": []
     },
     {
         "term": "ポンチ絵",
